@@ -1,0 +1,7 @@
+This code belongs to AKSHAY SUBHASH SAWANT, student, Georgia Institute of Technology.
+
+The main code is in threadDFT2d.cc
+
+Run the program using the make file.
+
+The outputs are stored in the MyAfter1D.txt, MyAfter2D.txt and MyAfterInverse.txt
